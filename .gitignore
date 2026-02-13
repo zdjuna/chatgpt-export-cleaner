@@ -1,0 +1,20 @@
+# Output
+clean_conversations/
+output/
+
+# Personal data
+conversations.json
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
